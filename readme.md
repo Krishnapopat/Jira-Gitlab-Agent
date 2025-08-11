@@ -22,8 +22,8 @@ This project consists of three separate MCP servers:
 ### 1. Clone and Setup
 
 ```bash
-git clone https://gitlab.searce.com/ojas.mahajan/dataminr-usecase.git
-cd dataminr-usecase
+git clone https://github.com/Krishnapopat/Jira-Gitlab-Agent.git
+cd Jira-Gitlab-Agent
 pip install -r requirements.txt
 ```
 
